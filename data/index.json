@@ -1,0 +1,62 @@
+[
+ {
+  "file": "bioconda-dump.ttl",
+  "size": 18331470,
+  "gzip": "bioconda-dump.ttl.gz",
+  "gzipSize": 1804070
+ },
+ {
+  "file": "biocontainers-dump.ttl",
+  "size": 5314464,
+  "gzip": "biocontainers-dump.ttl.gz",
+  "gzipSize": 708902
+ },
+ {
+  "file": "bioschemas-biii-dump.ttl",
+  "size": 1271628,
+  "gzip": "bioschemas-biii-dump.ttl.gz",
+  "gzipSize": 306991
+ },
+ {
+  "file": "bioschemas-dump.ttl",
+  "size": 38039383,
+  "gzip": "bioschemas-dump.ttl.gz",
+  "gzipSize": 7065287
+ },
+ {
+  "file": "bise-ontology-biii-dump.ttl",
+  "size": 2024513,
+  "gzip": "bise-ontology-biii-dump.ttl.gz",
+  "gzipSize": 380783
+ },
+ {
+  "file": "debian-dump.ttl",
+  "size": 495084,
+  "gzip": "debian-dump.ttl.gz",
+  "gzipSize": 46375
+ },
+ {
+  "file": "galaxy-dump.ttl",
+  "size": 4953862,
+  "gzip": "galaxy-dump.ttl.gz",
+  "gzipSize": 684979
+ },
+ {
+  "file": "galaxyworkflow-dump.ttl",
+  "size": 5307543,
+  "gzip": "galaxyworkflow-dump.ttl.gz",
+  "gzipSize": 471576
+ },
+ {
+  "file": "workflowhub-dump.ttl",
+  "size": 5706099,
+  "gzip": "workflowhub-dump.ttl.gz",
+  "gzipSize": 1245638
+ },
+ {
+  "file": "EDAM.owl",
+  "size": 3413870,
+  "gzip": "EDAM.owl.gz",
+  "gzipSize": 300783
+ }
+]
